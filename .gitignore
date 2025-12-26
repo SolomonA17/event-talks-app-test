@@ -1,0 +1,7 @@
+node_modules/
+event-website/generate-data.js
+event-website/src/schedule.json
+event-website/build/
+.DS_Store
+*.log
+.gemini/
